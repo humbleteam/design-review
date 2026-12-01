@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.17.0] - 2026-12-01
+
+- `references/review-rubric.md` gains a "Where to check a citation" section with the canonical URL for each citation source: Nielsen's 10 heuristics, WCAG 2.2 (normative text and Understanding docs), Apple Human Interface Guidelines and Material Design. The rubric already said never to cite a source the design was not checked against, and named no place to check. Citations in the output keep their short form; the links are for confirming a number or name, not for printing.
+
 ## [1.16.0] - 2026-11-26
 
 - New edge case: the user says the copy is placeholder. Copy is left out of the score and the issue list, with one line saying it was not reviewed; band 1's placeholder-copy wording stays for copy that ships, and applies unchanged when the user says nothing.

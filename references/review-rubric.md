@@ -59,3 +59,14 @@ A citation does not have to be a Nielsen heuristic. These are equally valid, and
 - **Named platform guidelines** - cite the guideline by name and topic, e.g. `Apple Human Interface Guidelines - navigation bars` or `Material Design - elevation`. Use these when the issue is platform-specific (a component that violates iOS or Android conventions).
 
 Do not cite a source you have not actually checked the design against. If none of the above fit an observation cleanly, the observation is probably a taste preference, not one of the issues to report.
+
+## Where to check a citation
+
+The rule above needs a place to check against. These are the canonical sources, so a citation can be confirmed against the original wording instead of against memory:
+
+- Nielsen's 10 heuristics - https://www.nngroup.com/articles/ten-usability-heuristics/
+- WCAG 2.2 success criteria - https://www.w3.org/TR/WCAG22/ (the normative text), with the intent and examples for each criterion at https://www.w3.org/WAI/WCAG22/Understanding/
+- Apple Human Interface Guidelines - https://developer.apple.com/design/human-interface-guidelines
+- Material Design - https://m3.material.io/
+
+A citation is still written in the short form above, never as a pasted link: the review cites a heuristic, a criterion or a guideline topic, and the link is for checking it, not for printing it. If a source above has moved or renamed the item being cited, cite the current name and number, not the one remembered.
