@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.18.0] - 2026-12-06
+
+- New edge case: the same screen sent in two renderings, a mobile and a desktop width or light and dark theme, with no decision question. Step 1 sent any two artifacts without a decision question to "ask which the user wants", which asked the user to choose between two views of one screen that ship together. It is now review mode with one review and one score: both renderings ship, so the band is set by what the weaker one costs to fix, every `Before` names the rendering it was seen in, and an issue in both is one entry with both named. Asking which rendering is better stays a decision question. Step 1 carries the exception, the edge-case table the row, and the README a matching FAQ answer.
+
 ## [1.17.0] - 2026-12-01
 
 - `references/review-rubric.md` gains a "Where to check a citation" section with the canonical URL for each citation source: Nielsen's 10 heuristics, WCAG 2.2 (normative text and Understanding docs), Apple Human Interface Guidelines and Material Design. The rubric already said never to cite a source the design was not checked against, and named no place to check. Citations in the output keep their short form; the links are for confirming a number or name, not for printing.
