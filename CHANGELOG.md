@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.19.0] - 2026-12-11
+
+- README Example output gains a worked example for one screen sent at two widths: an order-tracking screen at 390px and 1280px returns one review scored 3/4, the score set by what the mobile fix costs, each `Before` naming the width it was seen at, an issue present at both widths listed once with both named, and the short-list line for a two-issue 3/4. The 1.18.0 edge case and FAQ described this output; nothing showed one.
+
 ## [1.18.0] - 2026-12-06
 
 - New edge case: the same screen sent in two renderings, a mobile and a desktop width or light and dark theme, with no decision question. Step 1 sent any two artifacts without a decision question to "ask which the user wants", which asked the user to choose between two views of one screen that ship together. It is now review mode with one review and one score: both renderings ship, so the band is set by what the weaker one costs to fix, every `Before` names the rendering it was seen in, and an issue in both is one entry with both named. Asking which rendering is better stays a decision question. Step 1 carries the exception, the edge-case table the row, and the README a matching FAQ answer.

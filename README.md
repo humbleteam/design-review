@@ -96,6 +96,40 @@ Fix this first: the missing password guidance is the highest-cost fix - most
 likely to cause a failed submit, and a one-line copy change.
 ```
 
+The same screen sent at two widths is still one review with one score. Both versions ship,
+so the score is set by what the weaker one costs to fix, every `Before` names the width it
+was seen at, and a problem present at both widths is one issue, not two. Prompt: "Review our
+order-tracking screen." (two screenshots attached, the same screen at 390px and 1280px wide;
+the screen is invented for illustration):
+
+```
+## Order tracking - score 3/4
+
+### 1. "Track package" sits below the fold on mobile
+- Before: at 390px wide, three stacked summary cards (order number,
+  items, total) come first and "Track package" needs two scrolls to
+  reach; at 1280px it sits in the first viewport beside the cards.
+- After: at narrow widths, move "Track package" above the summary cards
+  and keep the desktop order unchanged.
+- Why: Nielsen heuristic #8 - aesthetic and minimalist design - three
+  cards of secondary detail push down the one action the screen is for.
+
+### 2. The delivery estimate gives no date
+- Before: at both widths, the status line reads "Arriving in 2-5 days"
+  with no date and no note of when the estimate was made.
+- After: show the dates, "Arriving 14-17 Mar", and the time the status
+  last updated under it.
+- Why: Nielsen heuristic #1 - visibility of system status - a relative
+  range cannot be checked against a calendar or a later visit.
+
+The list is short because the screen is in good shape: two discrete fixes,
+and nothing else at either width clears the bar.
+
+Fix this first: the mobile button. The desktop layout already puts it in
+view, but both versions ship, and a phone user has to find the screen's
+only action before anything else on it matters.
+```
+
 A comparison of two variants returns the third shape - one table, one winner, and a
 fix list that only holds what clears the impact bar. Prompt: "Which of these two plan
 pickers is better?" (two images attached; both screens are invented for illustration):
