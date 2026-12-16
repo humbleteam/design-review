@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.20.0] - 2026-12-16
+
+- New edge case: the steps of one flow sent together, such as three checkout steps or "review our onboarding flow", with no decision question. Step 1 sent any two or more artifacts without a decision question to "ask which the user wants", which asked the user to split a journey that ships as one. It is now review mode with one review and one score: the score is set by what the weakest step costs to fix, the cap of 6 covers the whole flow, every `Before` names its step, an issue repeated across steps is listed once, and issues that only exist between steps (a button label that changes, a total that disappears) count. Screens that do not hand off to each other stay separate reviews. Step 1 carries the exception, the edge-case table the row, and the README a matching FAQ answer.
+
 ## [1.19.0] - 2026-12-11
 
 - README Example output gains a worked example for one screen sent at two widths: an order-tracking screen at 390px and 1280px returns one review scored 3/4, the score set by what the mobile fix costs, each `Before` naming the width it was seen at, an issue present at both widths listed once with both named, and the short-list line for a two-issue 3/4. The 1.18.0 edge case and FAQ described this output; nothing showed one.
