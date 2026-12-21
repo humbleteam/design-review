@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.21.0] - 2026-12-21
+
+- README Example output gains a worked example for the steps of one flow: a three-step checkout (cart, shipping address, payment) returns one review scored 3/4, every `Before` naming its step, the order total that disappears on the payment step as the top fix, a primary button that reads "Continue", then "Next", then "Pay now" as the issue that only exists between steps, and one line on why a single-screen review could not have found it. The 1.20.0 edge case and FAQ described this output; nothing showed one.
+
 ## [1.20.0] - 2026-12-16
 
 - New edge case: the steps of one flow sent together, such as three checkout steps or "review our onboarding flow", with no decision question. Step 1 sent any two or more artifacts without a decision question to "ask which the user wants", which asked the user to split a journey that ships as one. It is now review mode with one review and one score: the score is set by what the weakest step costs to fix, the cap of 6 covers the whole flow, every `Before` names its step, an issue repeated across steps is listed once, and issues that only exist between steps (a button label that changes, a total that disappears) count. Screens that do not hand off to each other stay separate reviews. Step 1 carries the exception, the edge-case table the row, and the README a matching FAQ answer.

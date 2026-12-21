@@ -130,6 +130,49 @@ view, but both versions ship, and a phone user has to find the screen's
 only action before anything else on it matters.
 ```
 
+The steps of one flow sent together are one review with one score too. The score is set by
+the step that costs most to fix, the limit of six issues covers the whole flow, every
+`Before` names its step, and an issue that only exists between two steps counts. Prompt:
+"Review our checkout flow." (three screenshots attached in order: cart, shipping address,
+payment; the screens are invented for illustration):
+
+```
+## Checkout flow - score 3/4
+
+### 1. The order total disappears on payment
+- Before: step 1 of 3, cart, and step 2 of 3, shipping, both show the
+  order total under the items; step 3 of 3, payment, shows only the card
+  form and the "Pay now" button, with no total anywhere on the screen.
+- After: keep the order summary with the total on the payment step,
+  above "Pay now".
+- Why: Nielsen heuristic #6 - recognition rather than recall - the
+  amount being paid has to be remembered from a screen the user left.
+
+### 2. The primary button changes its label on every step
+- Before: the primary button reads "Continue" on step 1, "Next" on
+  step 2 and "Pay now" on step 3.
+- After: use "Continue" on steps 1 and 2 and keep "Pay now" for the step
+  that charges the card.
+- Why: Nielsen heuristic #4 - consistency and standards - one action
+  under two names makes the user check whether it does something else.
+
+### 3. Shipping fields have no visible labels
+- Before: step 2 of 3, shipping, has seven fields whose only names are
+  placeholder text that vanishes once typing starts.
+- After: add a persistent label above each field and keep the
+  placeholder as an example value only.
+- Why: WCAG 2.2 SC 3.3.2 (labels or instructions) - a field with no
+  visible label is not identified once it holds a value.
+
+Fix this first: the missing total. It is the one fix that touches money,
+and the step where it goes missing is the step where the card is charged.
+```
+
+The second issue is one that no single-screen review could find: each step reads fine on its
+own, and the problem only exists between them. The score is 3/4 because all three are
+discrete fixes inside a sound structure, and the weakest step, payment, needs one element
+put back rather than a restructure.
+
 A comparison of two variants returns the third shape - one table, one winner, and a
 fix list that only holds what clears the impact bar. Prompt: "Which of these two plan
 pickers is better?" (two images attached; both screens are invented for illustration):
