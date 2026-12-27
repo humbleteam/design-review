@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.22.0] - 2026-12-27
+
+- New edge case: a revised version of a screen reviewed earlier in the conversation ("I fixed those, review it again"), with no decision question. Step 1 counted artifacts and said nothing about one that arrives after its own earlier version was reviewed, so the revision could be routed to "ask which the user wants" or answered as an unrequested comparison. It is now review mode on the revision: the score comes from the bands again rather than from the old score moved up per fix, one line under the header names each earlier issue as fixed or still open, fixed issues are not relisted, still-open ones keep their earlier titles and rank with the new ones under the same cap of 6, and "is it better now?" stays a before-and-after comparison. An earlier review from another conversation is never reconstructed. Step 1 carries the exception, the edge-case table the row, and the README a matching FAQ answer.
+
 ## [1.21.0] - 2026-12-21
 
 - README Example output gains a worked example for the steps of one flow: a three-step checkout (cart, shipping address, payment) returns one review scored 3/4, every `Before` naming its step, the order total that disappears on the payment step as the top fix, a primary button that reads "Continue", then "Next", then "Pay now" as the issue that only exists between steps, and one line on why a single-screen review could not have found it. The 1.20.0 edge case and FAQ described this output; nothing showed one.
