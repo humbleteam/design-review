@@ -173,6 +173,48 @@ own, and the problem only exists between them. The score is 3/4 because all thre
 discrete fixes inside a sound structure, and the weakest step, payment, needs one element
 put back rather than a restructure.
 
+A revised version of a screen reviewed earlier in the same conversation gets a fresh review,
+not a checklist. One line under the score says which earlier issues are fixed and which are
+still open, by their earlier titles, and the score is worked out from the bands again. Prompt:
+"I fixed those, review it again." (the revised signup screen attached, later in the
+conversation that produced the signup review above; the screen is invented for illustration):
+
+```
+## Signup screen - score 3/4
+
+Since the last review: "Password field gives no format guidance until
+after submit" and "Form fields are unlabeled placeholder text" are
+fixed; "Primary action competes with a secondary link" is still open.
+
+### 1. Primary action competes with a secondary link
+- Before: "Create account" is now a filled button, but "Log in" sits
+  beside it as an outlined button of the same width and height.
+- After: move "Log in" below the filled button as plain text with no
+  border: "Already have an account? Log in".
+- Why: Nielsen heuristic #8 - aesthetic and minimalist design - two
+  buttons of one size still read as two primary actions.
+
+### 2. The new password helper text fails contrast
+- Before: the requirements line added under the password field is
+  #9CA3AF on a white background, 2.54:1 at 13px.
+- After: set the helper text to #4B5563, 7.56:1 on white, at the same
+  size.
+- Why: WCAG 2.2 SC 1.4.3 (contrast minimum) - text at this size needs
+  4.5:1.
+
+The list is short because the screen is in good shape: two discrete
+fixes, and nothing else clears the bar.
+
+Fix this first: the helper text. It was added to stop failed submits,
+and at 2.54:1 the guidance is on the screen but hard to read, so last
+review's top fix is not finished until it passes.
+```
+
+The score is 3/4 because both remaining items are discrete fixes on a sound structure, not
+because the earlier 2/4 moved up a band for two fixes. The second issue is one the fix itself
+opened, which is why a score is never carried over. The first keeps its earlier title because
+it is partly fixed, and a partly fixed issue is still open.
+
 A comparison of two variants returns the third shape - one table, one winner, and a
 fix list that only holds what clears the impact bar. Prompt: "Which of these two plan
 pickers is better?" (two images attached; both screens are invented for illustration):

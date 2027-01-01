@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.23.0] - 2027-01-01
+
+- README Example output gains a worked example for a revised screen reviewed again in the same conversation: the signup screen from the first example comes back with labels and password guidance added and returns one review scored 3/4, a line under the header naming the two fixed issues and the one still open by their earlier titles, the partly fixed primary-action issue kept under its earlier title, a new issue the fix itself opened (the added helper text at 2.54:1 against SC 1.4.3), the short-list line for a two-issue 3/4, and a note on why the score comes from the bands again rather than the old 2/4 moved up. The 1.22.0 edge case and FAQ described this output; nothing showed one.
+
 ## [1.22.0] - 2026-12-27
 
 - New edge case: a revised version of a screen reviewed earlier in the conversation ("I fixed those, review it again"), with no decision question. Step 1 counted artifacts and said nothing about one that arrives after its own earlier version was reviewed, so the revision could be routed to "ask which the user wants" or answered as an unrequested comparison. It is now review mode on the revision: the score comes from the bands again rather than from the old score moved up per fix, one line under the header names each earlier issue as fixed or still open, fixed issues are not relisted, still-open ones keep their earlier titles and rank with the new ones under the same cap of 6, and "is it better now?" stays a before-and-after comparison. An earlier review from another conversation is never reconstructed. Step 1 carries the exception, the edge-case table the row, and the README a matching FAQ answer.
